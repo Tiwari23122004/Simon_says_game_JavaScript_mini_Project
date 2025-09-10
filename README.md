@@ -30,5 +30,5 @@ The game challenges the player to remember and repeat an increasing sequence of 
 5. If you press the wrong button → ❌ Game Over.
 
 ---
-
-
+## LIVE URL
+https://tiwari23122004.github.io/Simon_says_game_JavaScript_mini_Project/
